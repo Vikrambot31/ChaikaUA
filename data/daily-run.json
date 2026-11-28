@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T12:38:18.920Z",
+      "key": "https://bigkyiv.com.ua/na-kyyivshhyni-povernuly-elektroenergiyu-100-tysyacham-rodyn-pislya-rosijskoyi-ataky/"
+    },
+    {
       "type": "places",
       "date": "2026-11-27",
       "publishedAt": "2026-11-27T17:41:47.886Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-09",
       "publishedAt": "2026-10-09T11:04:12.826Z",
       "key": "https://www.pravda.com.ua/news/2026/10/09/8057206/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-08",
-      "publishedAt": "2026-10-08T15:00:50.988Z",
-      "key": "places-Grano Bakery-Кав'ярня ХЛІБ та КАВА-2026-10-08"
     }
   ]
 }
