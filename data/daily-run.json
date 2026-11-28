@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T16:27:20.505Z",
+      "key": "places-ANMI SOUL-White Rabbit Coffee and Friends-2026-11-28"
+    },
+    {
       "type": "news",
       "date": "2026-11-28",
       "publishedAt": "2026-11-28T12:38:18.920Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-09",
       "publishedAt": "2026-10-09T14:45:05.176Z",
       "key": "places-Кав'ярня ХЛІБ та КАВА-Мозаїка Espresso bar-2026-10-09"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-09",
-      "publishedAt": "2026-10-09T11:04:12.826Z",
-      "key": "https://www.pravda.com.ua/news/2026/10/09/8057206/"
     }
   ]
 }
