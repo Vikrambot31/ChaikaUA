@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T14:47:23.526Z",
+      "key": "https://bigkyiv.com.ua/na-stancziyi-starovokzalna-oblashtovuyut-mobilne-ukryttya-na-piv-sotni-lyudej/"
+    },
+    {
       "type": "places",
       "date": "2026-11-29",
       "publishedAt": "2026-11-29T16:34:38.851Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-11",
       "publishedAt": "2026-10-11T10:29:24.751Z",
       "key": "https://bigkyiv.com.ua/nova-ataka-na-yandeks-vyklykala-masshtabnyj-zbij-u-roboti-rosijskyh-onlajn-servisiv/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-10",
-      "publishedAt": "2026-10-10T14:02:42.028Z",
-      "key": "places-Мозаїка Espresso bar-#МОЖЕКАВИ?-2026-10-10"
     }
   ]
 }
