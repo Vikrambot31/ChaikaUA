@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-Chaykava-NOVUS-2026-11-30",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "☕ Chaykava — вулиця Українського Відродження 🛒 NOVUS — вулиця Авіаконструктора Антонова #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-11-30T20:35:15.831Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/na-stancziyi-starovokzalna-oblashtovuyut-mobilne-ukryttya-na-piv-sotni-lyudej/",
     "title": "На станції «Старовокзальна» облаштовують мобільне укриття на пів сотні людей",
     "shortText": "На станції «Старовокзальна» Борщагівської лінії трамвая облаштовують мобільне укриття на 50+ людей. Для мешканців Чайки це додатковий пункт безпеки під час поїздок до центру та зменшення часу до укриття. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/nova-ataka-na-yandeks-vyklykala-masshtabnyj-zbij-u-roboti-rosijskyh-onlajn-servisiv/",
-    "title": "Нова атака на «Яндекс» викликала масштабний збій у роботі російських онлайн-сервісів",
-    "shortText": "У Володимирі атака на дата-центр «Яндекса» вимкнула електрику для тисяч людей. Для мешканців Чайки це означає стабільність інтернету та онлайн-сервісів, які залежать від російської інфраструктури. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/nova-ataka-na-yandeks-vyklykala-masshtabnyj-zbij-u-roboti-rosijskyh-onlajn-servisiv/",
-    "publishedAt": "2026-10-11T10:29:24.751Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]
