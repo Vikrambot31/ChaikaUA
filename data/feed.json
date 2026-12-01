@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/u-kyyevi-vnaslidok-rosijskoyi-ataky-zagynuly-5-lyudej-shhe-63-postrazhdal/",
+    "title": "У Києві внаслідок російської атаки загинули 5 людей, ще 63 постраждали",
+    "shortText": "Російська атака на Київ: 5 загиблих, 63 постраждалих, серед них діти. Для жителів Ірпеня — сигнал перевірити запаси в укриттях і готівки для екстреної допомоги сім'ї. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/u-kyyevi-vnaslidok-rosijskoyi-ataky-zagynuly-5-lyudej-shhe-63-postrazhdal/",
+    "publishedAt": "2026-12-01T22:07:30.984Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-Chaykava-NOVUS-2026-11-30",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "☕ Chaykava — вулиця Українського Відродження 🛒 NOVUS — вулиця Авіаконструктора Антонова #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-#МОЖЕКАВИ?-Fora-2026-10-11",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ #МОЖЕКАВИ? — вулиця Валерія Лобановського, 29 🛒 Fora — вулиця Грушевського, 12 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-11T14:27:10.446Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]

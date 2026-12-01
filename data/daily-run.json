@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-01T22:07:30.985Z",
+      "key": "https://bigkyiv.com.ua/u-kyyevi-vnaslidok-rosijskoyi-ataky-zagynuly-5-lyudej-shhe-63-postrazhdal/"
+    },
+    {
       "type": "places",
       "date": "2026-11-30",
       "publishedAt": "2026-11-30T20:35:15.832Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-12",
       "publishedAt": "2026-10-12T11:33:07.862Z",
       "key": "https://bigkyiv.com.ua/vorog-prodovzhuye-obstrilyuvaty-kyyiv-ye-pryloty-na-darnyczi-ta-solomyanczi/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-11",
-      "publishedAt": "2026-10-11T14:27:10.447Z",
-      "key": "places-#МОЖЕКАВИ?-Fora-2026-10-11"
     }
   ]
 }
