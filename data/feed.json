@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-BALCONE COFFEE-Coffee ART-2026-12-02",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "☕ BALCONE COFFEE — вулиця Валерія Лобановського, 26 к2 ☕ Coffee ART — вулиця Валерія Лобановського, 25 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-02T05:06:36.262Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/u-kyyevi-vnaslidok-rosijskoyi-ataky-zagynuly-5-lyudej-shhe-63-postrazhdal/",
     "title": "У Києві внаслідок російської атаки загинули 5 людей, ще 63 постраждали",
     "shortText": "Російська атака на Київ: 5 загиблих, 63 постраждалих, серед них діти. Для жителів Ірпеня — сигнал перевірити запаси в укриттях і готівки для екстреної допомоги сім'ї. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/vorog-prodovzhuye-obstrilyuvaty-kyyiv-ye-pryloty-na-darnyczi-ta-solomyanczi/",
-    "title": "Ворог продовжує обстрілювати Київ: є прильоти на Дарниці та Солом’янці (оновлено)",
-    "shortText": "У Києві продовжуються обстріли безпілотниками — є враження в районах Дарниці та Солом'янки. Для жителів Чайки це означає можливі затримки громадського транспорту та важливість дотримання правил безпеки. #ЖКЧайка #Ірпінь #КиївськаОбласть #БезпекаЖителів",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/vorog-prodovzhuye-obstrilyuvaty-kyyiv-ye-pryloty-na-darnyczi-ta-solomyanczi/",
-    "publishedAt": "2026-10-12T11:33:07.861Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]

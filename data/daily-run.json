@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T05:06:36.263Z",
+      "key": "places-BALCONE COFFEE-Coffee ART-2026-12-02"
+    },
+    {
       "type": "news",
       "date": "2026-12-02",
       "publishedAt": "2026-12-01T22:07:30.985Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-12",
       "publishedAt": "2026-10-12T17:05:02.928Z",
       "key": "places-Fora-Кав'ярня-кондитерська \"Гамак\"-2026-10-12"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-12",
-      "publishedAt": "2026-10-12T11:33:07.862Z",
-      "key": "https://bigkyiv.com.ua/vorog-prodovzhuye-obstrilyuvaty-kyyiv-ye-pryloty-na-darnyczi-ta-solomyanczi/"
     }
   ]
 }
