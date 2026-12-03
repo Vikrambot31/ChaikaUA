@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-Coffee ART-ANMI SOUL-2026-12-03",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "☕ Coffee ART — вулиця Валерія Лобановського, 25 ☕ ANMI SOUL — вулиця Валерія Лобановського, 18 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-03T09:32:21.297Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://www.pravda.com.ua/news/2026/12/03/8065764/",
     "title": "Кількість постраждалих внаслідок російської атаки на Київ зросла до 59: серед них 2-річна дитина",
     "shortText": "Росія атакувала Київ 2 грудня: 59 постраждалих, пошкоджені житлові будинки та інфраструктура. Для мешканців Чайки це нагадування про важливість цивільного захисту та готовності до надзвичайних ситуацій. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/pid-udarom-baza-iskanderiv-genshtab-povidomyv-pro-urazhennya-vijskovyh-obyektiv-rf/",
-    "title": "Під ударом — база «Іскандерів»: Генштаб повідомив про ураження військових об’єктів РФ",
-    "shortText": "Генштаб повідомив про ураження ремонтної бази «Іскандерів» у Курській області. Це послаблює можливості РФ завдавати ударів по мирних районах Бучанського р-ну, включаючи Ірпінь. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/pid-udarom-baza-iskanderiv-genshtab-povidomyv-pro-urazhennya-vijskovyh-obyektiv-rf/",
-    "publishedAt": "2026-10-13T11:19:59.664Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]

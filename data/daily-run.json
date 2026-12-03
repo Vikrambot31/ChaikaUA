@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T09:32:21.298Z",
+      "key": "places-Coffee ART-ANMI SOUL-2026-12-03"
+    },
+    {
       "type": "news",
       "date": "2026-12-03",
       "publishedAt": "2026-12-03T03:21:18.916Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-13",
       "publishedAt": "2026-10-13T15:21:15.167Z",
       "key": "places-Кав'ярня-кондитерська \"Гамак\"-BALCONE COFFEE-2026-10-13"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-13",
-      "publishedAt": "2026-10-13T11:19:59.665Z",
-      "key": "https://bigkyiv.com.ua/pid-udarom-baza-iskanderiv-genshtab-povidomyv-pro-urazhennya-vijskovyh-obyektiv-rf/"
     }
   ]
 }
