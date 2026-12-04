@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T04:55:35.974Z",
+      "key": "https://www.pravda.com.ua/news/2026/12/04/8065996/"
+    },
+    {
       "type": "places",
       "date": "2026-12-03",
       "publishedAt": "2026-12-03T09:32:21.298Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-14",
       "publishedAt": "2026-10-14T09:11:56.156Z",
       "key": "https://bigkyiv.com.ua/rosiyany-vdaryly-po-obyektah-zaliznyczi-u-pyaty-oblastyah/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-13",
-      "publishedAt": "2026-10-13T15:21:15.167Z",
-      "key": "places-Кав'ярня-кондитерська \"Гамак\"-BALCONE COFFEE-2026-10-13"
     }
   ]
 }
