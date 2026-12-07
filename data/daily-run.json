@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T14:32:40.673Z",
+      "key": "https://bigkyiv.com.ua/modulni-ukryttya-zyavlyatsya-shhe-na-troh-zaliznychnyh-stancziyah-kyyivshhyny/"
+    },
+    {
       "type": "places",
       "date": "2026-12-06",
       "publishedAt": "2026-12-06T16:39:57.714Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-16",
       "publishedAt": "2026-10-16T12:47:08.392Z",
       "key": "places-ANMI SOUL-White Rabbit Coffee and Friends-2026-10-16"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-16",
-      "publishedAt": "2026-10-16T08:40:04.416Z",
-      "key": "https://bigkyiv.com.ua/klychko-poyasnyv-chomu-u-kyyevi-dosi-nemaye-mobilnyh-ukryttiv/"
     }
   ]
 }
