@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T21:06:52.609Z",
+      "key": "places-NOVUS-Grano Bakery-2026-12-07"
+    },
+    {
       "type": "news",
       "date": "2026-12-07",
       "publishedAt": "2026-12-07T14:32:40.673Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-17",
       "publishedAt": "2026-10-17T08:11:16.559Z",
       "key": "https://bigkyiv.com.ua/do-40-godyn-na-kordoni-rosijski-ataky-spovilnyly-ruh-mizh-ukrayinoyu-ta-polshheyu/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-16",
-      "publishedAt": "2026-10-16T12:47:08.392Z",
-      "key": "places-ANMI SOUL-White Rabbit Coffee and Friends-2026-10-16"
     }
   ]
 }
