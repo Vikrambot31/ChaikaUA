@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T19:51:30.974Z",
+      "key": "places-Grano Bakery-Кав'ярня ХЛІБ та КАВА-2026-12-08"
+    },
+    {
       "type": "news",
       "date": "2026-12-08",
       "publishedAt": "2026-12-08T15:05:13.566Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-18",
       "publishedAt": "2026-10-18T08:28:15.513Z",
       "key": "https://bigkyiv.com.ua/u-kyyevi-ta-oblasti-tuman-ogolosheno-zhovtyj-riven-nebezpeky/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-17",
-      "publishedAt": "2026-10-17T11:48:09.011Z",
-      "key": "places-White Rabbit Coffee and Friends-Chaykava-2026-10-17"
     }
   ]
 }

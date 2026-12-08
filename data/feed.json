@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-Grano Bakery-Кав'ярня ХЛІБ та КАВА-2026-12-08",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "🛒 Grano Bakery — вулиця Валерія Лобановського, 35 ☕ Кав'ярня ХЛІБ та КАВА — вулиця Валерія Лобановського, 18 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-08T19:51:30.973Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/ekspert-z-energetyky-12-godyn-zi-svitlom-i-12-godyn-bez-nogo-cze-shhe-vidnosno-pryjnyatnyj-rezhym/",
     "title": "Експерт з енергетики: “12 годин зі світлом і 12 годин без нього — це ще відносно прийнятний режим”",
     "shortText": "У разі графіків відключення світла на 12 годин денно мешканці Чайки можуть планувати роботу побутової техніки й заряджати девайси відповідно до часу подачі електроенергії. #ЖКЧайка #Ірпінь #КиївськаОбласть #Енергетика",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-White Rabbit Coffee and Friends-Chaykava-2026-10-17",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ White Rabbit Coffee and Friends — вулиця Валерія Лобановського, 26 к2 ☕ Chaykava — вулиця Українського Відродження #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-17T11:48:09.010Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
