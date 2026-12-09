@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T17:33:22.214Z",
+      "key": "https://bigkyiv.com.ua/podaruj-sobi-rik-zdorovyh-zadovolen-vidkryj-dlya-sebe-5-element/"
+    },
+    {
       "type": "places",
       "date": "2026-12-08",
       "publishedAt": "2026-12-08T19:51:30.974Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-18",
       "publishedAt": "2026-10-18T12:13:52.415Z",
       "key": "places-Chaykava-NOVUS-2026-10-18"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-18",
-      "publishedAt": "2026-10-18T08:28:15.513Z",
-      "key": "https://bigkyiv.com.ua/u-kyyevi-ta-oblasti-tuman-ogolosheno-zhovtyj-riven-nebezpeky/"
     }
   ]
 }
