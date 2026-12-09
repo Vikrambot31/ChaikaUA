@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-09T22:51:28.740Z",
+      "key": "places-Кав'ярня ХЛІБ та КАВА-Мозаїка Espresso bar-2026-12-10"
+    },
+    {
       "type": "news",
       "date": "2026-12-09",
       "publishedAt": "2026-12-09T17:33:22.214Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-19",
       "publishedAt": "2026-10-19T09:29:40.098Z",
       "key": "https://bigkyiv.com.ua/vnaslidok-nichnoyi-rosijskoyi-raketnoyi-ataky-zaznala-poshkodzhen-lodova-arena-shalett/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-18",
-      "publishedAt": "2026-10-18T12:13:52.415Z",
-      "key": "places-Chaykava-NOVUS-2026-10-18"
     }
   ]
 }

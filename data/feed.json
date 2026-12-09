@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-Кав'ярня ХЛІБ та КАВА-Мозаїка Espresso bar-2026-12-10",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "☕ Кав'ярня ХЛІБ та КАВА — вулиця Валерія Лобановського, 18 ☕ Мозаїка Espresso bar — вулиця Валерія Лобановського #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-09T22:51:28.739Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/podaruj-sobi-rik-zdorovyh-zadovolen-vidkryj-dlya-sebe-5-element/",
     "title": "Подаруй собі рік здорових задоволень: відкрий для себе «5 елемент»",
     "shortText": "У Ірпені відкрився велнес-центр «5 елемент» з фітнесом, спа та косметикою. Для мешканців Чайки — нова можливість дбати про здоров'я поруч з домом. #ЖКЧайка #Ірпінь #КиївськаОбласть #Wellness",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-Chaykava-NOVUS-2026-10-18",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ Chaykava — вулиця Українського Відродження 🛒 NOVUS — вулиця Авіаконструктора Антонова #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-18T12:13:52.414Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
