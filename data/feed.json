@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://www.pravda.com.ua/news/2026/12/10/8067180/",
+    "title": "Зеленський підписав указ про безоплатний проїзд у громадському транспорті з 15 грудня",
+    "shortText": "З 15 грудня безоплатний проїзд у громадському транспорті запроваджується в Київській області. Мешканці Чайки зекономлять на дорозі до роботи та навчання на весь період до квітня. #ЖКЧайка #Ірпінь #КиївськаОбласть #ГромадськийТранспорт",
+    "sourceName": "www.pravda.com.ua",
+    "sourceUrl": "https://www.pravda.com.ua/news/2026/12/10/8067180/",
+    "publishedAt": "2026-12-10T19:07:36.602Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-Кав'ярня ХЛІБ та КАВА-Мозаїка Espresso bar-2026-12-10",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "☕ Кав'ярня ХЛІБ та КАВА — вулиця Валерія Лобановського, 18 ☕ Мозаїка Espresso bar — вулиця Валерія Лобановського #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/vnaslidok-nichnoyi-rosijskoyi-raketnoyi-ataky-zaznala-poshkodzhen-lodova-arena-shalett/",
-    "title": "Внаслідок нічної російської ракетної атаки зазнала пошкоджень льодова арена «Шалетт»",
-    "shortText": "Льодова арена «Шалетт» у Києві постраждала від російської ракетної атаки. Для мешканців Чайки це означає, що й наша область залишається під загрозою, потрібна постійна готовність. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/vnaslidok-nichnoyi-rosijskoyi-raketnoyi-ataky-zaznala-poshkodzhen-lodova-arena-shalett/",
-    "publishedAt": "2026-10-19T09:29:40.097Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]
