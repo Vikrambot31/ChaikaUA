@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T20:21:39.736Z",
+      "key": "https://bigkyiv.com.ua/masshtabna-kiberataka-paralizuvala-sajty-ta-systemy-mvs-chehiyi/"
+    },
+    {
       "type": "places",
       "date": "2026-12-11",
       "publishedAt": "2026-12-11T00:47:58.766Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-20",
       "publishedAt": "2026-10-20T13:06:04.218Z",
       "key": "places-Grano Bakery-Кав'ярня ХЛІБ та КАВА-2026-10-20"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-20",
-      "publishedAt": "2026-10-20T09:02:54.838Z",
-      "key": "https://bigkyiv.com.ua/naslidky-ataky-na-kyyivshhynu-chetvero-lyudej-zagynuly-shhe-27-travmovani/"
     }
   ]
 }
