@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-#МОЖЕКАВИ?-Fora-2026-12-11",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "☕ #МОЖЕКАВИ? — вулиця Валерія Лобановського, 29 🛒 Fora — вулиця Грушевського, 12 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-11T00:47:58.764Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://www.pravda.com.ua/news/2026/12/10/8067180/",
     "title": "Зеленський підписав указ про безоплатний проїзд у громадському транспорті з 15 грудня",
     "shortText": "З 15 грудня безоплатний проїзд у громадському транспорті запроваджується в Київській області. Мешканці Чайки зекономлять на дорозі до роботи та навчання на весь період до квітня. #ЖКЧайка #Ірпінь #КиївськаОбласть #ГромадськийТранспорт",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-NOVUS-Grano Bakery-2026-10-19",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "🛒 NOVUS — вулиця Авіаконструктора Антонова 🛒 Grano Bakery — вулиця Валерія Лобановського, 35 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-19T15:04:34.534Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
