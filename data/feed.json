@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-Fora-Кав'ярня-кондитерська \"Гамак\"-2026-12-13",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "🛒 Fora — вулиця Грушевського, 12 ☕ Кав'ярня-кондитерська \"Гамак\" — вулиця Валерія Лобановського #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-12T23:27:37.290Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/na-kyyivshhyni-v-buchanskomu-ta-chastyni-obuhivskogo-rajoniv-diyut-ekstreni-vidklyuchennya-svitla-dtek/",
     "title": "На Київщині в Бучанському та частині Обухівського районів діють екстрені відключення світла — ДТЕК",
     "shortText": "На Київщині в Бучанському районі запровадили екстрені відключення світла. Мешканців Чайки це торкається прямо — готуйтеся до можливих перебоїв електроенергії. #ЖКЧайка #Ірпінь #КиївськаОбласть #енергетика",
@@ -1084,17 +1095,6 @@
     "sourceName": "ChaikaUA",
     "sourceUrl": "https://chaika-ua.netlify.app",
     "publishedAt": "2026-10-22T13:15:50.069Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
-  },
-  {
-    "id": "places-Кав'ярня ХЛІБ та КАВА-Мозаїка Espresso bar-2026-10-21",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ Кав'ярня ХЛІБ та КАВА — вулиця Валерія Лобановського, 18 ☕ Мозаїка Espresso bar — вулиця Валерія Лобановського #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-21T13:17:02.707Z",
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
