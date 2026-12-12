@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T00:55:17.314Z",
+      "key": "places-Fora-Кав'ярня-кондитерська \"Гамак\"-2026-12-12"
+    },
+    {
       "type": "news",
       "date": "2026-12-11",
       "publishedAt": "2026-12-11T20:21:39.736Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-21",
       "publishedAt": "2026-10-21T09:02:15.395Z",
       "key": "https://bigkyiv.com.ua/budivlya-posolstva-bilorusi-zarostaye-buryanamy-komunalnyky-sudyatsya-cherez-borgy-za-opalennya/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-20",
-      "publishedAt": "2026-10-20T13:06:04.218Z",
-      "key": "places-Grano Bakery-Кав'ярня ХЛІБ та КАВА-2026-10-20"
     }
   ]
 }
