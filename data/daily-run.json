@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T19:10:42.496Z",
+      "key": "https://bigkyiv.com.ua/na-kyyivshhyni-v-buchanskomu-ta-chastyni-obuhivskogo-rajoniv-diyut-ekstreni-vidklyuchennya-svitla-dtek/"
+    },
+    {
       "type": "places",
       "date": "2026-12-12",
       "publishedAt": "2026-12-12T00:55:17.314Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-21",
       "publishedAt": "2026-10-21T13:17:02.708Z",
       "key": "places-Кав'ярня ХЛІБ та КАВА-Мозаїка Espresso bar-2026-10-21"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-21",
-      "publishedAt": "2026-10-21T09:02:15.395Z",
-      "key": "https://bigkyiv.com.ua/budivlya-posolstva-bilorusi-zarostaye-buryanamy-komunalnyky-sudyatsya-cherez-borgy-za-opalennya/"
     }
   ]
 }
