@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-Кав'ярня-кондитерська \"Гамак\"-BALCONE COFFEE-2026-12-14",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "☕ Кав'ярня-кондитерська \"Гамак\" — вулиця Валерія Лобановського ☕ BALCONE COFFEE — вулиця Валерія Лобановського, 26 к2 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-13T23:17:03.612Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/vzhe-drugu-dobu-u-zhyteliv-lisovogo-masyvu-pereboyi-z-vodopostachannyam/",
     "title": "Вже другу добу у жителів Лісового масиву перебої з водопостачанням",
     "shortText": "У Лісовому масиві другу добу перебої з водою через несправності на насосній станції. Мешканцям Чайки слід забезпечити запас води та стежити за оновленнями від «Київводоканалу». #ЖКЧайка #Ірпінь #КиївськаОбласть #ЖКП",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/plan-stijkosti-kyyeva-planuyut-vykonaty-do-grudnya-klychko/",
-    "title": "План стійкості Києва планують виконати до грудня – Кличко",
-    "shortText": "План стійкості Києва виконаний на 60%, роботи завершать до грудня. Для мешканців Чайки це означає поліпшення енергозабезпечення та комунальних послуг у регіоні. #ЖКЧайка #Ірпінь #КиївськаОбласть #Енергетика",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/plan-stijkosti-kyyeva-planuyut-vykonaty-do-grudnya-klychko/",
-    "publishedAt": "2026-10-23T08:59:24.309Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]
