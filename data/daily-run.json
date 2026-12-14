@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T20:17:47.069Z",
+      "key": "https://bigkyiv.com.ua/kyyiv-upershe-iz-serpnya-prozhyv-ponad-dvi-doby-bez-povitryanyh-tryvog/"
+    },
+    {
       "type": "places",
       "date": "2026-12-14",
       "publishedAt": "2026-12-13T23:17:03.613Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-24",
       "publishedAt": "2026-10-24T08:33:11.606Z",
       "key": "https://bigkyiv.com.ua/zyma-zminyuye-pravyla-na-dorozi-shho-proponuye-lassa-dlya-sezonu-2026-2027/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-23",
-      "publishedAt": "2026-10-23T12:55:08.089Z",
-      "key": "places-#МОЖЕКАВИ?-Fora-2026-10-23"
     }
   ]
 }

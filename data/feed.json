@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/kyyiv-upershe-iz-serpnya-prozhyv-ponad-dvi-doby-bez-povitryanyh-tryvog/",
+    "title": "Київ уперше із серпня прожив понад дві доби без повітряних тривог",
+    "shortText": "Київ уперше з серпня провів понад 48 годин без повітряних тривог. Для Ірпені та Чайки це сигнал, що повітряна безпека поступово покращується. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/kyyiv-upershe-iz-serpnya-prozhyv-ponad-dvi-doby-bez-povitryanyh-tryvog/",
+    "publishedAt": "2026-12-14T20:17:47.068Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-Кав'ярня-кондитерська \"Гамак\"-BALCONE COFFEE-2026-12-14",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "☕ Кав'ярня-кондитерська \"Гамак\" — вулиця Валерія Лобановського ☕ BALCONE COFFEE — вулиця Валерія Лобановського, 26 к2 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-#МОЖЕКАВИ?-Fora-2026-10-23",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ #МОЖЕКАВИ? — вулиця Валерія Лобановського, 29 🛒 Fora — вулиця Грушевського, 12 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-23T12:55:08.088Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
