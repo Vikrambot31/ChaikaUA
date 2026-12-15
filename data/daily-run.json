@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T04:10:17.190Z",
+      "key": "places-Coffee ART-ANMI SOUL-2026-12-15"
+    },
+    {
       "type": "news",
       "date": "2026-12-14",
       "publishedAt": "2026-12-14T20:17:47.069Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-24",
       "publishedAt": "2026-10-24T12:17:34.980Z",
       "key": "places-Fora-Кав'ярня-кондитерська \"Гамак\"-2026-10-24"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-24",
-      "publishedAt": "2026-10-24T08:33:11.606Z",
-      "key": "https://bigkyiv.com.ua/zyma-zminyuye-pravyla-na-dorozi-shho-proponuye-lassa-dlya-sezonu-2026-2027/"
     }
   ]
 }
