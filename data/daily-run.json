@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T03:17:07.465Z",
+      "key": "places-ANMI SOUL-White Rabbit Coffee and Friends-2026-12-16"
+    },
+    {
       "type": "news",
       "date": "2026-12-16",
       "publishedAt": "2026-12-15T23:58:24.492Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-25",
       "publishedAt": "2026-10-25T12:48:59.617Z",
       "key": "places-Кав'ярня-кондитерська \"Гамак\"-BALCONE COFFEE-2026-10-25"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-25",
-      "publishedAt": "2026-10-25T08:52:18.885Z",
-      "key": "https://bigkyiv.com.ua/pomerla-zhurnalistka-bojova-medykynya-ta-veteranka-olena-shargovska-z-pozyvnym-dzhejn/"
     }
   ]
 }
