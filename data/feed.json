@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/pershi-alternatyvni-mostovi-perepravy-u-kyyevi-mayut-zyavytysya-do-vesny/",
+    "title": "Перші альтернативні мостові переправи у Києві мають з’явитися до весни",
+    "shortText": "У Києві планують побудувати три альтернативні мостові переправи через Дніпро до весни 2027-го. Для мешканців Чайки це означає швидший доступ до столиці та розвантаження існуючих транспортних артерій. #ЖКЧайка #Ірпінь #КиївськаОбласть #Інфраструктура",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/pershi-alternatyvni-mostovi-perepravy-u-kyyevi-mayut-zyavytysya-do-vesny/",
+    "publishedAt": "2026-12-17T10:43:30.662Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-ANMI SOUL-White Rabbit Coffee and Friends-2026-12-16",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "☕ ANMI SOUL — вулиця Валерія Лобановського, 18 ☕ White Rabbit Coffee and Friends — вулиця Валерія Лобановського, 26 к2 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-Кав'ярня-кондитерська \"Гамак\"-BALCONE COFFEE-2026-10-25",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ Кав'ярня-кондитерська \"Гамак\" — вулиця Валерія Лобановського ☕ BALCONE COFFEE — вулиця Валерія Лобановського, 26 к2 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-25T12:48:59.616Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
