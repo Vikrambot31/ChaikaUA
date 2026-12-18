@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T10:14:52.251Z",
+      "key": "https://bigkyiv.com.ua/u-mikrorajoni-dvrz-planuyut-vidremontuvaty-kilczevu-dorogu/"
+    },
+    {
       "type": "places",
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T14:42:27.419Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-27",
       "publishedAt": "2026-10-27T09:30:32.275Z",
       "key": "https://www.pravda.com.ua/news/2026/10/27/8059879/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-26",
-      "publishedAt": "2026-10-26T14:37:42.641Z",
-      "key": "places-BALCONE COFFEE-Coffee ART-2026-10-26"
     }
   ]
 }
