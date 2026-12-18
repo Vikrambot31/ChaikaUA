@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:28:54.830Z",
+      "key": "places-Chaykava-NOVUS-2026-12-18"
+    },
+    {
       "type": "news",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T10:14:52.251Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-27",
       "publishedAt": "2026-10-27T13:41:52.192Z",
       "key": "places-Coffee ART-ANMI SOUL-2026-10-27"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-27",
-      "publishedAt": "2026-10-27T09:30:32.275Z",
-      "key": "https://www.pravda.com.ua/news/2026/10/27/8059879/"
     }
   ]
 }

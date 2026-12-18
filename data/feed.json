@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-Chaykava-NOVUS-2026-12-18",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "☕ Chaykava — вулиця Українського Відродження 🛒 NOVUS — вулиця Авіаконструктора Антонова #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-18T14:28:54.829Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/u-mikrorajoni-dvrz-planuyut-vidremontuvaty-kilczevu-dorogu/",
     "title": "У мікрорайоні ДВРЗ планують відремонтувати кільцеву дорогу",
     "shortText": "У Дніпровському районі столиці планують відремонтувати кільцеву дорогу біля ДВРЗ. Це поліпшить транспортне сполучення між Ірпінню та Києвом для мешканців Чайки. #ЖКЧайка #Ірпінь #КиївськаОбласть #Дороги",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://www.pravda.com.ua/news/2026/10/27/8059879/",
-    "title": "Зеленський: Росія вдарила 16 балістичними ракетами",
-    "shortText": "Ночі на 27 жовтня Росія атакувала Україну 16 балістичними ракетами. Для мешканців Чайки це означає посилену готовність до можливих перебоїв електроенергії та необхідність дотримуватися правил безпеки. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
-    "sourceName": "www.pravda.com.ua",
-    "sourceUrl": "https://www.pravda.com.ua/news/2026/10/27/8059879/",
-    "publishedAt": "2026-10-27T09:30:32.273Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]
