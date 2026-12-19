@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-NOVUS-Grano Bakery-2026-12-19",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "🛒 NOVUS — вулиця Авіаконструктора Антонова 🛒 Grano Bakery — вулиця Валерія Лобановського, 35 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-19T13:40:47.490Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/generatory-ta-energonezalezhnist-zminyuyut-cziny-na-orendu-zhytla-v-kyyevi/",
     "title": "Генератори та енергонезалежність змінюють ціни на оренду житла в Києві",
     "shortText": "Генератори й автономне енергопостачання стали вирішальним фактором ціноутворення на ринку оренди в столиці. Для мешканців Чайки це означає, що вибір резервного живлення впливає на вартість утримання квартири. #ЖКЧайка #Ірпінь #КиївськаОбласть #Енергонезалежність",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/systemy-dlya-videonaglyadu-u-kyyevi-zakupyly-zi-zbytkamy-u-ponad-21-mln-grn/",
-    "title": "Системи для відеонагляду у Києві закупили зі збитками у понад 2,1 млн грн",
-    "shortText": "У Києві закупили камери відеоспостереження зі збитками понад 2,1 млн грн через тендер з одним учасником. Для мешканців Чайки це означає ризик неефективного використання бюджету на безпеку міста. #ЖКЧайка #Ірпінь #КиївськаОбласть #Безпека",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/systemy-dlya-videonaglyadu-u-kyyevi-zakupyly-zi-zbytkamy-u-ponad-21-mln-grn/",
-    "publishedAt": "2026-10-28T10:15:05.974Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]

@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:40:47.491Z",
+      "key": "places-NOVUS-Grano Bakery-2026-12-19"
+    },
+    {
       "type": "news",
       "date": "2026-12-19",
       "publishedAt": "2026-12-19T09:48:17.494Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-28",
       "publishedAt": "2026-10-28T14:37:26.190Z",
       "key": "places-ANMI SOUL-White Rabbit Coffee and Friends-2026-10-28"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-28",
-      "publishedAt": "2026-10-28T10:15:05.975Z",
-      "key": "https://bigkyiv.com.ua/systemy-dlya-videonaglyadu-u-kyyevi-zakupyly-zi-zbytkamy-u-ponad-21-mln-grn/"
     }
   ]
 }
