@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T09:48:17.494Z",
+      "key": "https://bigkyiv.com.ua/generatory-ta-energonezalezhnist-zminyuyut-cziny-na-orendu-zhytla-v-kyyevi/"
+    },
+    {
       "type": "places",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T14:28:54.830Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-28",
       "publishedAt": "2026-10-28T10:15:05.975Z",
       "key": "https://bigkyiv.com.ua/systemy-dlya-videonaglyadu-u-kyyevi-zakupyly-zi-zbytkamy-u-ponad-21-mln-grn/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-27",
-      "publishedAt": "2026-10-27T13:41:52.192Z",
-      "key": "places-Coffee ART-ANMI SOUL-2026-10-27"
     }
   ]
 }

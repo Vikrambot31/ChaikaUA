@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/generatory-ta-energonezalezhnist-zminyuyut-cziny-na-orendu-zhytla-v-kyyevi/",
+    "title": "Генератори та енергонезалежність змінюють ціни на оренду житла в Києві",
+    "shortText": "Генератори й автономне енергопостачання стали вирішальним фактором ціноутворення на ринку оренди в столиці. Для мешканців Чайки це означає, що вибір резервного живлення впливає на вартість утримання квартири. #ЖКЧайка #Ірпінь #КиївськаОбласть #Енергонезалежність",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/generatory-ta-energonezalezhnist-zminyuyut-cziny-na-orendu-zhytla-v-kyyevi/",
+    "publishedAt": "2026-12-19T09:48:17.492Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-Chaykava-NOVUS-2026-12-18",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "☕ Chaykava — вулиця Українського Відродження 🛒 NOVUS — вулиця Авіаконструктора Антонова #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-Coffee ART-ANMI SOUL-2026-10-27",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ Coffee ART — вулиця Валерія Лобановського, 25 ☕ ANMI SOUL — вулиця Валерія Лобановського, 18 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-27T13:41:52.191Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
