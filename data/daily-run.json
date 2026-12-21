@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T17:20:52.666Z",
+      "key": "places-Кав'ярня ХЛІБ та КАВА-Мозаїка Espresso bar-2026-12-21"
+    },
+    {
       "type": "news",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T11:26:47.917Z",
@@ -593,12 +599,6 @@
       "date": "2026-10-30",
       "publishedAt": "2026-10-30T14:39:05.092Z",
       "key": "places-Chaykava-NOVUS-2026-10-30"
-    },
-    {
-      "type": "news",
-      "date": "2026-10-30",
-      "publishedAt": "2026-10-30T10:40:10.063Z",
-      "key": "https://bigkyiv.com.ua/na-pravomu-berezi-kyyeva-grafiky-tymchasovo-ne-diyut-cherez-avariyu-na-poshkodzhenij-merezhi/"
     }
   ]
 }
