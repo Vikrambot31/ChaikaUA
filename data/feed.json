@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/na-darnyczi-cherez-pidtoplennya-dorogy-perekryly-ruh/",
+    "title": "На Дарниці через підтоплення дороги перекрили рух",
+    "shortText": "Комунальна аварія в Києві перекрила рух на Дарниці, об'їзди тепер через бульвар Верховної Ради. Для мешканців Чайки це означає довші подорожі до центру міста в найближчі дні. #ЖКЧайка #Ірпінь #КиївськаОбласть #Транспорт",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/na-darnyczi-cherez-pidtoplennya-dorogy-perekryly-ruh/",
+    "publishedAt": "2026-12-21T11:26:47.916Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-Grano Bakery-Кав'ярня ХЛІБ та КАВА-2026-12-20",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "🛒 Grano Bakery — вулиця Валерія Лобановського, 35 ☕ Кав'ярня ХЛІБ та КАВА — вулиця Валерія Лобановського, 18 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-White Rabbit Coffee and Friends-Chaykava-2026-10-29",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ White Rabbit Coffee and Friends — вулиця Валерія Лобановського, 26 к2 ☕ Chaykava — вулиця Українського Відродження #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-29T14:43:04.928Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
