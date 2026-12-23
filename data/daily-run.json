@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T15:18:23.394Z",
+      "key": "places-#МОЖЕКАВИ?-Fora-2026-12-23"
+    },
+    {
       "type": "news",
       "date": "2026-12-23",
       "publishedAt": "2026-12-23T11:05:45.708Z",
@@ -593,12 +599,6 @@
       "date": "2026-11-01",
       "publishedAt": "2026-11-01T14:34:45.418Z",
       "key": "places-Кав'ярня-кондитерська \"Гамак\"-BALCONE COFFEE-2026-11-01"
-    },
-    {
-      "type": "news",
-      "date": "2026-11-01",
-      "publishedAt": "2026-11-01T10:57:26.602Z",
-      "key": "https://bigkyiv.com.ua/rosiya-vnochi-atakuvala-czyvilni-j-energetychni-obyekty-infrastruktury-ye-poraneni/"
     }
   ]
 }
