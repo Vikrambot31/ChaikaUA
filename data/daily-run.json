@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T11:05:45.708Z",
+      "key": "https://bigkyiv.com.ua/u-kyyevi-vidnovyly-ruh-mostamy-za-poperednim-rezhymom-yaki-obmezhennya-diyut/"
+    },
+    {
       "type": "places",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T15:22:05.036Z",
@@ -593,12 +599,6 @@
       "date": "2026-11-01",
       "publishedAt": "2026-11-01T10:57:26.602Z",
       "key": "https://bigkyiv.com.ua/rosiya-vnochi-atakuvala-czyvilni-j-energetychni-obyekty-infrastruktury-ye-poraneni/"
-    },
-    {
-      "type": "places",
-      "date": "2026-10-31",
-      "publishedAt": "2026-10-31T13:57:54.227Z",
-      "key": "places-NOVUS-Grano Bakery-2026-10-31"
     }
   ]
 }

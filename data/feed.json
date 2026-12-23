@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/u-kyyevi-vidnovyly-ruh-mostamy-za-poperednim-rezhymom-yaki-obmezhennya-diyut/",
+    "title": "У Києві відновили рух мостами за попереднім режимом: які обмеження діють",
+    "shortText": "Більшість київських мостів повернулися до звичайного режиму, але Північний міст залишається закритим в обох напрямках. Для мешканців Чайки це означає стабільніший транспортний потік до міста та зменшення затримок. #ЖКЧайка #Ірпінь #КиївськаОбласть #Транспорт",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/u-kyyevi-vidnovyly-ruh-mostamy-za-poperednim-rezhymom-yaki-obmezhennya-diyut/",
+    "publishedAt": "2026-12-23T11:05:45.707Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-Мозаїка Espresso bar-#МОЖЕКАВИ?-2026-12-22",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "☕ Мозаїка Espresso bar — вулиця Валерія Лобановського ☕ #МОЖЕКАВИ? — вулиця Валерія Лобановського, 29 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-NOVUS-Grano Bakery-2026-10-31",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "🛒 NOVUS — вулиця Авіаконструктора Антонова 🛒 Grano Bakery — вулиця Валерія Лобановського, 35 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-10-31T13:57:54.226Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
