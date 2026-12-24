@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-Fora-Кав'ярня-кондитерська \"Гамак\"-2026-12-24",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "🛒 Fora — вулиця Грушевського, 12 ☕ Кав'ярня-кондитерська \"Гамак\" — вулиця Валерія Лобановського #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-24T15:11:24.099Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/stalo-vidomo-koly-zhytelyam-livogo-berega-stolyczi-povernut-svitlo/",
     "title": "Стало відомо, коли жителям лівого берега столиці повернуть світло",
     "shortText": "Енергетики поновлюють електропостачання на лівому березі Києва після масованої атаки. Мешканцям Чайки це означає можливу нестабільність у мережі через перевантаження ліній під час відновлення. #ЖКЧайка #Ірпінь #КиївськаОбласть #Електропостачання",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/koly-znykaye-gps-v-ukrayini-stvoryly-navigator-dlya-vodiyiv-shho-praczyuye-za-vlasnoyu-kartoyu-dorig-zi-smartfona/",
-    "title": "Коли зникає GPS: в Україні створили навігатор для водіїв, що працює за власною картою доріг зі смартфона",
-    "shortText": "Українські розробники створили навігатор «Орієнтир», що працює без GPS-сигналу через датчики смартфона. Для мешканців Чайки це означає надійну навігацію по дорогах Ірпеня навіть при поганому сигналі. #ЖКЧайка #Ірпінь #КиївськаОбласть #Навігація",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/koly-znykaye-gps-v-ukrayini-stvoryly-navigator-dlya-vodiyiv-shho-praczyuye-za-vlasnoyu-kartoyu-dorig-zi-smartfona/",
-    "publishedAt": "2026-11-02T11:55:36.620Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]
