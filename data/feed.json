@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/stalo-vidomo-koly-zhytelyam-livogo-berega-stolyczi-povernut-svitlo/",
+    "title": "Стало відомо, коли жителям лівого берега столиці повернуть світло",
+    "shortText": "Енергетики поновлюють електропостачання на лівому березі Києва після масованої атаки. Мешканцям Чайки це означає можливу нестабільність у мережі через перевантаження ліній під час відновлення. #ЖКЧайка #Ірпінь #КиївськаОбласть #Електропостачання",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/stalo-vidomo-koly-zhytelyam-livogo-berega-stolyczi-povernut-svitlo/",
+    "publishedAt": "2026-12-24T11:06:52.307Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-#МОЖЕКАВИ?-Fora-2026-12-23",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "☕ #МОЖЕКАВИ? — вулиця Валерія Лобановського, 29 🛒 Fora — вулиця Грушевського, 12 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-Кав'ярня-кондитерська \"Гамак\"-BALCONE COFFEE-2026-11-01",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ Кав'ярня-кондитерська \"Гамак\" — вулиця Валерія Лобановського ☕ BALCONE COFFEE — вулиця Валерія Лобановського, 26 к2 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-11-01T14:34:45.417Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
