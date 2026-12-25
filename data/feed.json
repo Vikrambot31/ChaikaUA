@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/u-kyyevi-ta-oblasti-na-rizdvo-zalyshayutsya-obmezhennya-elektropostachannya/",
+    "title": "У Києві та області на Різдво залишаються обмеження електропостачання",
+    "shortText": "На Різдво в Київській області продовжуються обмеження електропостачання через пошкодження інфраструктури. Мешканцям Чайки варто планувати використання електроенергії та мати запас резервного освітлення. #ЖКЧайка #Ірпінь #КиївськаОбласть #Енергетика",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/u-kyyevi-ta-oblasti-na-rizdvo-zalyshayutsya-obmezhennya-elektropostachannya/",
+    "publishedAt": "2026-12-25T11:16:21.761Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-Fora-Кав'ярня-кондитерська \"Гамак\"-2026-12-24",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "🛒 Fora — вулиця Грушевського, 12 ☕ Кав'ярня-кондитерська \"Гамак\" — вулиця Валерія Лобановського #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-BALCONE COFFEE-Coffee ART-2026-11-02",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ BALCONE COFFEE — вулиця Валерія Лобановського, 26 к2 ☕ Coffee ART — вулиця Валерія Лобановського, 25 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-11-02T17:30:26.397Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
