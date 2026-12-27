@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/cherez-vorozhi-ataky-znestrumleno-chastynu-spozhyvachiv-u-kyyevi-ta-shesty-oblastyah/",
+    "title": "Через ворожі атаки знеструмлено частину споживачів у Києві та шести областях",
+    "shortText": "Російські атаки на енергетичну інфраструктуру знеструмлили частини Київської обл., включаючи Бучанський район. Мешканцям Чайки можливі перебої з електропостачанням — переходьте на альтернативні джерела енергії. #ЖКЧайка #Ірпінь #КиївськаОбласть #Енергетика",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/cherez-vorozhi-ataky-znestrumleno-chastynu-spozhyvachiv-u-kyyevi-ta-shesty-oblastyah/",
+    "publishedAt": "2026-12-27T10:54:19.910Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "https://www.pravda.com.ua/news/2026/12/26/8069502/",
     "title": "Росіяни місяць готували масштабний штурм напередодні Різдва і за 12 годин втратили 350 військових – \"Азов\"",
     "shortText": "На Донеччині ЗСУ відбили масштабний штурм РФ: 350 військових і 142 одиниці техніки втрачено за 12 годин. Успіхи на фронті — це безпека для наших громад. #ЖКЧайка #Ірпінь #КиївськаОбласть #Оборона",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/stabilizuvaty-sytuacziyu-ne-vdayetsya-u-kyyevi-diyut-ekstreni-vidklyuchennya-svitla/",
-    "title": "Стабілізувати ситуацію не вдається: у Києві діють екстрені відключення світла",
-    "shortText": "У Києві та Київській області 4 листопада діють екстрені відключення світла. Мешканцям Чайки варто готуватися до перебоїв і мати запас води та зарядженої електроніки. #ЖКЧайка #Ірпінь #КиївськаОбласть #Енергетика",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/stabilizuvaty-sytuacziyu-ne-vdayetsya-u-kyyevi-diyut-ekstreni-vidklyuchennya-svitla/",
-    "publishedAt": "2026-11-04T11:47:14.493Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]

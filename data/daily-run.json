@@ -2,6 +2,12 @@
   "runs": [
     {
       "type": "news",
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T10:54:19.911Z",
+      "key": "https://bigkyiv.com.ua/cherez-vorozhi-ataky-znestrumleno-chastynu-spozhyvachiv-u-kyyevi-ta-shesty-oblastyah/"
+    },
+    {
+      "type": "news",
       "date": "2026-12-26",
       "publishedAt": "2026-12-26T10:45:52.989Z",
       "key": "https://www.pravda.com.ua/news/2026/12/26/8069502/"
@@ -593,12 +599,6 @@
       "date": "2026-11-04",
       "publishedAt": "2026-11-04T15:49:29.220Z",
       "key": "places-ANMI SOUL-White Rabbit Coffee and Friends-2026-11-04"
-    },
-    {
-      "type": "news",
-      "date": "2026-11-04",
-      "publishedAt": "2026-11-04T11:47:14.494Z",
-      "key": "https://bigkyiv.com.ua/stabilizuvaty-sytuacziyu-ne-vdayetsya-u-kyyevi-diyut-ekstreni-vidklyuchennya-svitla/"
     }
   ]
 }
