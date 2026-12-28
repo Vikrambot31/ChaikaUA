@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-28T12:43:55.795Z",
+      "key": "https://bigkyiv.com.ua/zbyta-finlyandiyeyu-raketa-bula-rosijskoyu-h-101-zelenskyj/"
+    },
+    {
       "type": "places",
       "date": "2026-12-27",
       "publishedAt": "2026-12-27T14:55:24.658Z",
@@ -593,12 +599,6 @@
       "date": "2026-11-05",
       "publishedAt": "2026-11-05T15:52:17.592Z",
       "key": "places-White Rabbit Coffee and Friends-Chaykava-2026-11-05"
-    },
-    {
-      "type": "news",
-      "date": "2026-11-05",
-      "publishedAt": "2026-11-05T11:45:24.297Z",
-      "key": "https://bigkyiv.com.ua/vpav-na-dorogu-ta-potrapyv-pid-vantazhivku-policziya-rozsliduye-zagybel-cholovika-na-kyyivshhyni/"
     }
   ]
 }
