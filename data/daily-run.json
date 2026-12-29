@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T11:55:24.872Z",
+      "key": "https://bigkyiv.com.ua/u-kyyevi-diyut-avarijni-vidklyuchennya-svitla-a-na-kyyivshhyni-grafiky-z-tryvalymy-obmezhennyamy/"
+    },
+    {
       "type": "places",
       "date": "2026-12-28",
       "publishedAt": "2026-12-28T18:16:00.399Z",
@@ -593,12 +599,6 @@
       "date": "2026-11-06",
       "publishedAt": "2026-11-06T15:26:35.325Z",
       "key": "places-Chaykava-NOVUS-2026-11-06"
-    },
-    {
-      "type": "news",
-      "date": "2026-11-06",
-      "publishedAt": "2026-11-06T11:43:18.500Z",
-      "key": "https://bigkyiv.com.ua/na-kyyivshhyni-derzhavi-povernuly-288-gektariv-lisu-vartistyu-ponad-31-mln-grn/"
     }
   ]
 }
