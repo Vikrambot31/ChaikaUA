@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-Chaykava-NOVUS-2026-12-30",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "☕ Chaykava — вулиця Українського Відродження 🛒 NOVUS — вулиця Авіаконструктора Антонова #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2026-12-30T15:37:50.763Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/vodijczi-land-rover-yaka-na-smert-zbyla-patrulnogo-ta-zhinku-povidomyly-pro-pidozru/",
     "title": "Водійці Land Rover, яка на смерть збила патрульного та жінку, повідомили про підозру",
     "shortText": "На Дарницькому мості Land Rover збила патрульного та пішохода — це нагадує про небезпеку на магістралях біля Ірпеня. Для мешканців Чайки актуальна тема безпеки на дорогах і дотримання правил руху. #ЖКЧайка #Ірпінь #КиївськаОбласть #БезпекаНаДорогах",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-NOVUS-Grano Bakery-2026-11-07",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "🛒 NOVUS — вулиця Авіаконструктора Антонова 🛒 Grano Bakery — вулиця Валерія Лобановського, 35 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-11-07T14:28:19.274Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]
