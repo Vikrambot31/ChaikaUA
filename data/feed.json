@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/na-prospekti-yevropejskogo-soyuzu-vidnovyly-ruh-transportu-yak-kursuyut-avtobusy/",
+    "title": "На проспекті Європейського союзу відновили рух транспорту: як курсують автобуси",
+    "shortText": "На проспекті Європейського Союзу відновили рух транспорту — повернулися маршрути №36-ТР і №102. Для мешканців Чайки це скорочує час проїзду до центру Києва. #ЖКЧайка #Ірпінь #КиївськаОбласть #Транспорт",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/na-prospekti-yevropejskogo-soyuzu-vidnovyly-ruh-transportu-yak-kursuyut-avtobusy/",
+    "publishedAt": "2026-12-31T11:50:16.467Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-Chaykava-NOVUS-2026-12-30",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "☕ Chaykava — вулиця Українського Відродження 🛒 NOVUS — вулиця Авіаконструктора Антонова #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/vivat-zakryvaye-chastynu-knygaren-cherez-tryvali-povitryani-tryvogy/",
-    "title": "Vivat закриває частину книгарень через тривалі повітряні тривоги",
-    "shortText": "Видавництво Vivat закриває книгарні через повітряні тривоги. Для мешканців Чайки це означає обмежений доступ до нових книг та періодики в найближчих місяцях. #ЖКЧайка #Ірпінь #КиївськаОбласть #Культура",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/vivat-zakryvaye-chastynu-knygaren-cherez-tryvali-povitryani-tryvogy/",
-    "publishedAt": "2026-11-08T10:58:14.684Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]
