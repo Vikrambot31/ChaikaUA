@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T15:51:01.529Z",
+      "key": "places-NOVUS-Grano Bakery-2026-12-31"
+    },
+    {
       "type": "news",
       "date": "2026-12-31",
       "publishedAt": "2026-12-31T11:50:16.468Z",
@@ -593,12 +599,6 @@
       "date": "2026-11-09",
       "publishedAt": "2026-11-09T12:24:58.030Z",
       "key": "https://bigkyiv.com.ua/shlyager-roku-2026-zibrov-rotaru-kravchuk-ta-julik-vystupyly-na-velykomu-konczerti-v-kyyevi/"
-    },
-    {
-      "type": "places",
-      "date": "2026-11-08",
-      "publishedAt": "2026-11-08T14:36:43.153Z",
-      "key": "places-Grano Bakery-Кав'ярня ХЛІБ та КАВА-2026-11-08"
     }
   ]
 }
