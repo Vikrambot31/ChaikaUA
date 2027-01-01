@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://bigkyiv.com.ua/u-kyyevi-cherez-komunalnu-avariyu-perekryly-ruh-prospektom-valeriya-lobanovskogo/",
+    "title": "У Києві через комунальну аварію перекрили рух проспектом Валерія Лобановського",
+    "shortText": "У Києві через комунальну аварію перекрили рух проспектом Валерія Лобановського — може стосуватися мешканців Ірпеня та Чайки. #ЖКЧайка #Ірпінь #КиївськаОбласть #Новини",
+    "sourceName": "bigkyiv.com.ua",
+    "sourceUrl": "https://bigkyiv.com.ua/u-kyyevi-cherez-komunalnu-avariyu-perekryly-ruh-prospektom-valeriya-lobanovskogo/",
+    "publishedAt": "2027-01-01T12:02:41.604Z",
+    "priority": "important",
+    "aiGenerated": true,
+    "postType": "news"
+  },
+  {
     "id": "places-NOVUS-Grano Bakery-2026-12-31",
     "title": "Два місця на Чайці, куди можна піти сьогодні",
     "shortText": "🛒 NOVUS — вулиця Авіаконструктора Антонова 🛒 Grano Bakery — вулиця Валерія Лобановського, 35 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
@@ -1087,16 +1098,5 @@
     "priority": "info",
     "aiGenerated": true,
     "postType": "places"
-  },
-  {
-    "id": "https://bigkyiv.com.ua/shlyager-roku-2026-zibrov-rotaru-kravchuk-ta-julik-vystupyly-na-velykomu-konczerti-v-kyyevi/",
-    "title": "«Шлягер року – 2026»: Зібров, Ротару, Кравчук та JULIK виступили на великому концерті в Києві",
-    "shortText": "У Палаці «Україна» пройшов концерт «Шлягер року – 2026» з Зібровим, Ротару та JULIK перед 2500 глядачами. Для мешканців Чайки це нагадування, що культурне життя Київа продовжується навіть у складні часи. #ЖКЧайка #Ірпінь #КиївськаОбласть #Культура",
-    "sourceName": "bigkyiv.com.ua",
-    "sourceUrl": "https://bigkyiv.com.ua/shlyager-roku-2026-zibrov-rotaru-kravchuk-ta-julik-vystupyly-na-velykomu-konczerti-v-kyyevi/",
-    "publishedAt": "2026-11-09T12:24:58.028Z",
-    "priority": "important",
-    "aiGenerated": true,
-    "postType": "news"
   }
 ]
