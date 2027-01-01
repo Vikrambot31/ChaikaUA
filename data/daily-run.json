@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T16:11:08.471Z",
+      "key": "places-Кав'ярня-кондитерська \"Гамак\"-BALCONE COFFEE-2027-01-01"
+    },
+    {
       "type": "news",
       "date": "2027-01-01",
       "publishedAt": "2027-01-01T12:02:41.606Z",
@@ -593,12 +599,6 @@
       "date": "2026-11-10",
       "publishedAt": "2026-11-10T11:59:42.164Z",
       "key": "https://bigkyiv.com.ua/restoran-u-kyyevi-buv-ostannim-merezha-shvydkogo-harchuvannya-salateira-prypynyla-diyalnist/"
-    },
-    {
-      "type": "places",
-      "date": "2026-11-09",
-      "publishedAt": "2026-11-09T17:54:33.992Z",
-      "key": "places-Кав'ярня ХЛІБ та КАВА-Мозаїка Espresso bar-2026-11-09"
     }
   ]
 }
