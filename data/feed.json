@@ -1,5 +1,16 @@
 [
   {
+    "id": "places-BALCONE COFFEE-Coffee ART-2027-01-02",
+    "title": "Два місця на Чайці, куди можна піти сьогодні",
+    "shortText": "☕ BALCONE COFFEE — вулиця Валерія Лобановського, 26 к2 ☕ Coffee ART — вулиця Валерія Лобановського, 25 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
+    "sourceName": "ChaikaUA",
+    "sourceUrl": "https://chaika-ua.netlify.app",
+    "publishedAt": "2027-01-02T14:54:44.766Z",
+    "priority": "info",
+    "aiGenerated": true,
+    "postType": "places"
+  },
+  {
     "id": "https://bigkyiv.com.ua/shho-robyty-yakshho-u-budynku-znykla-voda-ta-yak-znajty-yiyi-bezpechne-dzherelo/",
     "title": "Що робити, якщо у будинку зникла вода, та як знайти її безпечне джерело",
     "shortText": "Обстріли в Бучанському районі часто пошкоджують водопровід, і вода в кранах зникає раптово. Для мешканців Чайки це означає потребу мати запас питної води й знати, де її безпечно набирати. #ЖКЧайка #Ірпінь #КиївськаОбласть #Водопостачання",
@@ -1087,16 +1098,5 @@
     "priority": "important",
     "aiGenerated": true,
     "postType": "news"
-  },
-  {
-    "id": "places-Мозаїка Espresso bar-#МОЖЕКАВИ?-2026-11-10",
-    "title": "Два місця на Чайці, куди можна піти сьогодні",
-    "shortText": "☕ Мозаїка Espresso bar — вулиця Валерія Лобановського ☕ #МОЖЕКАВИ? — вулиця Валерія Лобановського, 29 #ЖКЧайка #Ірпінь #КиївськаОбласть #Місця",
-    "sourceName": "ChaikaUA",
-    "sourceUrl": "https://chaika-ua.netlify.app",
-    "publishedAt": "2026-11-10T15:53:30.704Z",
-    "priority": "info",
-    "aiGenerated": true,
-    "postType": "places"
   }
 ]

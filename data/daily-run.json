@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "places",
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T14:54:44.767Z",
+      "key": "places-BALCONE COFFEE-Coffee ART-2027-01-02"
+    },
+    {
       "type": "news",
       "date": "2027-01-02",
       "publishedAt": "2027-01-02T11:00:54.179Z",
@@ -593,12 +599,6 @@
       "date": "2026-11-11",
       "publishedAt": "2026-11-11T11:37:52.252Z",
       "key": "https://bigkyiv.com.ua/metro-znovu-ne-yizdyt-cherez-pivdennyj-mist/"
-    },
-    {
-      "type": "places",
-      "date": "2026-11-10",
-      "publishedAt": "2026-11-10T15:53:30.704Z",
-      "key": "places-Мозаїка Espresso bar-#МОЖЕКАВИ?-2026-11-10"
     }
   ]
 }
