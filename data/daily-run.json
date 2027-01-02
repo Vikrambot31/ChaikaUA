@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "type": "news",
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T11:00:54.179Z",
+      "key": "https://bigkyiv.com.ua/shho-robyty-yakshho-u-budynku-znykla-voda-ta-yak-znajty-yiyi-bezpechne-dzherelo/"
+    },
+    {
       "type": "places",
       "date": "2027-01-01",
       "publishedAt": "2027-01-01T16:11:08.471Z",
@@ -593,12 +599,6 @@
       "date": "2026-11-10",
       "publishedAt": "2026-11-10T15:53:30.704Z",
       "key": "places-Мозаїка Espresso bar-#МОЖЕКАВИ?-2026-11-10"
-    },
-    {
-      "type": "news",
-      "date": "2026-11-10",
-      "publishedAt": "2026-11-10T11:59:42.164Z",
-      "key": "https://bigkyiv.com.ua/restoran-u-kyyevi-buv-ostannim-merezha-shvydkogo-harchuvannya-salateira-prypynyla-diyalnist/"
     }
   ]
 }
